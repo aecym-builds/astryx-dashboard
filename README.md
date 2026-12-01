@@ -2,6 +2,8 @@
 
 A one-page admin dashboard built with [Astryx](https://astryx.dev) (`@astryxdesign/core` 0.7.17), React 19 and Vite.
 
+**Live:** https://aecym-builds.github.io/astryx-dashboard/
+
 - `src/App.jsx` — the page: `AppShell` + `SideNav` sidebar, a row of four stat cards, and a deployments `Table` inside a `Card`.
 - `src/Page.jsx` — the page wrapped in the neutral `Theme` (used for the standalone export).
 - `src/main.jsx` — app entry, imports Astryx base styles.
